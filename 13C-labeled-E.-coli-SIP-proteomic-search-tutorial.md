@@ -18,9 +18,9 @@ mkdir fasta raw ft regular sip configs bin
 ```bash
 cd raw
 # Download raw file with 1% 13C
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2018/11/PXD011737/Isolife_Sample11_Elite_SIP_Run1_01.raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/.raw
 # Download raw file with 50% 13C
-wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/2018/11/PXD011737/Isolife_Sample13_Elite_SIP_Run5_08.raw
+wget ftp://ftp.pride.ebi.ac.uk/pride/data/archive/.raw
 ```
 
 ### Download Sipros program
