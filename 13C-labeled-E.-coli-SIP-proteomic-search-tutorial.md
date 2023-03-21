@@ -8,7 +8,7 @@ conda create -n mono -c conda-forge mono
 conda create -n r -c conda-forge -c bioconda r-base r-stringr r-tidyr bioconductor-biostrings
 ```
 
-### make folder for the workflow
+### Make folder for the workflow
 
 ```bash
 mkdir fasta raw ft regular sip configs bin
@@ -42,7 +42,7 @@ conda activate mono
 mono bin/bin/Raxport.exe -i raw -o ft -j 8
 ```
 
-### make fasta database with reverse decoy
+### Make fasta database with reverse decoy
 
 ```bash
 cd fasta
