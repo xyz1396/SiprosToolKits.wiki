@@ -145,6 +145,6 @@ Rscript bin/V4Scripts/getLabelPCTinEachFT.R \
     -o sip/coli
 ```
 
-The isotopic abundance of PSMs and peptides is in the "SearchName" column in *.psm.txt
+The isotopic abundance of PSMs and peptides is in the "SearchName" column in *.psm.txt. The percentage in "SearchName" is multiplied by 1000
   
-The isotopic abundance of Proteins is in the "AverageEnrichmentLevel" column in *.pro.cluster.txt and in *.LabelPCTcount.txt
+The isotopic abundance of Proteins is in the "AverageEnrichmentLevel" column in *.pro.cluster.txt and in *.LabelPCTcount.txt. The percentage in "AverageEnrichmentLevel" is multiplied by 1000
